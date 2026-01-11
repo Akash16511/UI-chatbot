@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jio Mind – An AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <button id="menu-btn" class="icon-btn">
+      <img src="assets/menu.png" alt="Menu" class="icon-img" />
+    </button>
+    <span class="title">Jio Mind – An AI Assistant</span>
+    <button id="user-btn" class="icon-btn">
+      <img src="assets/user.png" alt="User" class="icon-img" />
+    </button>
+  </div>
+  <div id="menu-popup" class="menu-popup hidden">
+    <ul>
+      <li id="new-chat">New Chat</li>
+      <li id="save-chat">Save Chat</li>
+      <li id="history">History</li>
+      <li id="delete-chat">Delete Chat</li>
+    </ul>
+  </div>
+  <div id="user-popup" class="user-popup hidden">
+    <p>User Info & Login</p>
+  </div>
+  <div class="chat-container">
+    <div id="chat-history"></div>
+    <div class="chat-input">
+      <input type="text" id="user-query" placeholder="Enter your query">
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+  <footer>
+    <span>© 2026 intel. All rights reserved</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
